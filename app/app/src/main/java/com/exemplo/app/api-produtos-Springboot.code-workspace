@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "api-produtos-Springboot",
+			"path": "../../../../../../../../../../gabri_twnau2e/api-produtos-Springboot"
+		},
+		{
+			"name": "app",
+			"path": "../../../../../.."
+		}
+	],
+	"settings": {
+		"java.compile.nullAnalysis.mode": "automatic"
+	}
+}

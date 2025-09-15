@@ -1,0 +1,5 @@
+- controller: classes que recebem as requisições HTTP
+- service: regras de negócio e lógica da aplicação
+- repository: interfaces que fazem a persistência de dados (Spring Data JPA)
+- model ou domain: classes de domínio ou entidades do banco de dados.
+- config: classes de configuração (exemplo: CORS, segurança)
